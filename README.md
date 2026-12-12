@@ -1,5 +1,11 @@
 # 🛡️ WebGuard 2.0
 
+## Repository guide
+
+This repository contains the WebGuard dashboard and a separate [file triage exercise](malware_detection/README.md). The file exercise uses a small example dataset and is independent of the dashboard. Its results are educational and are not evidence of real-world detection accuracy.
+
+For the separate multi-format project, see [Malware Detection System](https://github.com/Salma1604ltsu/malware-detection-system).
+
 **Defensive Web Application Security Assessment Platform**
 
 WebGuard is a Python/Flask security assessment dashboard for **authorized** web applications. It performs passive, non-destructive checks and turns configuration signals into severity-rated findings and remediation guidance.
